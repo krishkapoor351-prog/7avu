@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Quicksand:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 350 60% 95%;
+    --foreground: 350 40% 20%;
+
+    --card: 350 50% 97%;
+    --card-foreground: 350 40% 20%;
+
+    --popover: 350 50% 97%;
+    --popover-foreground: 350 40% 20%;
+
+    --primary: 348 70% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 350 50% 90%;
+    --secondary-foreground: 348 70% 40%;
+
+    --muted: 350 30% 92%;
+    --muted-foreground: 350 20% 50%;
+
+    --accent: 40 80% 65%;
+    --accent-foreground: 40 80% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 30% 88%;
+    --input: 350 30% 88%;
+    --ring: 348 70% 56%;
+
+    --radius: 1rem;
+
+    --rose-deep: 348 80% 48%;
+    --rose-light: 350 70% 80%;
+    --rose-blush: 350 60% 92%;
+    --rose-petal: 355 75% 65%;
+    --cream: 35 50% 95%;
+    --gold-sparkle: 42 90% 65%;
+    --teddy-brown: 25 50% 45%;
+    --teddy-light: 30 45% 65%;
+
+    --font-display: 'Dancing Script', cursive;
+    --font-body: 'Quicksand', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    overflow: hidden;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px hsl(var(--primary) / 0.4), 0 0 40px hsl(var(--primary) / 0.2);
+  }
+
+  .sparkle-glow {
+    filter: drop-shadow(0 0 4px hsl(var(--gold-sparkle) / 0.8));
+  }
+}
